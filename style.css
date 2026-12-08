@@ -1,0 +1,389 @@
+/* Yleiset asetukset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #222222;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: #0033A0;
+}
+
+a:hover {
+    color: #00A9E0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Ylätunniste ja navigaatio (Oulun brändivärit) */
+header {
+    background-color: #0033A0;
+    color: #FFFFFF;
+    border-bottom: 4px solid #00A9E0;
+    padding: 16px 0;
+}
+
+.header-sisalto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.sivuston-nimi {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.sivuston-nimi:hover {
+    color: #FFFFFF;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: inline-block;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #FFFFFF;
+}
+
+nav a.active {
+    background-color: #00A9E0;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+/* Pääsisältö */
+main {
+    flex: 1;
+    padding: 36px 0 48px 0;
+}
+
+h1 {
+    color: #0033A0;
+    font-size: 2rem;
+    margin-bottom: 14px;
+}
+
+h2 {
+    color: #0033A0;
+    font-size: 1.45rem;
+    margin-bottom: 16px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #00A9E0;
+}
+
+h3 {
+    color: #0033A0;
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 14px;
+}
+
+.sivun-johdanto {
+    margin-bottom: 28px;
+    max-width: 780px;
+}
+
+/* Etusivun esittelyosio */
+.esittely {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    background-color: #F4F6F9;
+    padding: 28px;
+    border-radius: 8px;
+    border-left: 5px solid #00A9E0;
+    margin-bottom: 40px;
+}
+
+.esittely-teksti {
+    flex: 2;
+}
+
+.esittely-teksti p:last-child {
+    margin-bottom: 0;
+}
+
+.esittely-kuva {
+    flex: 1;
+    max-width: 280px;
+}
+
+.esittely-kuva img {
+    border-radius: 6px;
+    border: 2px solid #00A9E0;
+}
+
+.kuvateksti {
+    font-size: 0.85rem;
+    color: #555555;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+/* Infografiikka: Aivazovski numeroina */
+.infografiikka {
+    margin-bottom: 40px;
+}
+
+.numero-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.numero-kortti {
+    background-color: #F4F6F9;
+    border-top: 4px solid #00A9E0;
+    border-radius: 6px;
+    padding: 20px 16px;
+    text-align: center;
+}
+
+.numero-arvo {
+    display: block;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0033A0;
+    margin-bottom: 6px;
+}
+
+.numero-otsikko {
+    display: block;
+    font-weight: 700;
+    color: #222222;
+    margin-bottom: 8px;
+}
+
+.numero-kortti p {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+/* Etusivun näyttelynostot */
+.osio-kortit {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.osio-kortti {
+    background-color: #F4F6F9;
+    padding: 22px;
+    border-radius: 6px;
+    border: 1px solid #DCE3EC;
+}
+
+.nappi {
+    display: inline-block;
+    background-color: #0033A0;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 4px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+.nappi:hover {
+    background-color: #00A9E0;
+    color: #FFFFFF;
+}
+
+/* Galleriakortit (Myrskyt ja Valo) */
+.galleria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.galleria-grid-kaksi {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.taulu-kortti {
+    background-color: #F4F6F9;
+    border-radius: 8px;
+    border: 1px solid #DCE3EC;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.taulu-kortti img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-bottom: 3px solid #00A9E0;
+}
+
+.taulu-sisalto {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.taulu-sisalto p {
+    font-size: 0.95rem;
+    flex: 1;
+}
+
+.tiedot-lista {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.tiedot-lista li {
+    background-color: #FFFFFF;
+    border: 1px solid #00A9E0;
+    color: #0033A0;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.lisatieto-linkit {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #DCE3EC;
+    font-size: 0.9rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+}
+
+.lisatieto-linkit a {
+    font-weight: 600;
+}
+
+/* Lähteet ja tekijänoikeudet */
+.lahde-laatikko {
+    background-color: #F4F6F9;
+    padding: 22px 24px;
+    border-radius: 6px;
+    border-left: 4px solid #0033A0;
+    margin-bottom: 24px;
+}
+
+.lahde-laatikko ul {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.lahde-laatikko li {
+    margin-bottom: 8px;
+}
+
+/* Alatunniste */
+footer {
+    background-color: #0033A0;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 18px 0;
+    border-top: 4px solid #00A9E0;
+    font-size: 0.92rem;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+/* Responsiivisuus tabletti- ja mobiilinäytöille */
+@media (max-width: 960px) {
+    .numero-grid,
+    .galleria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .header-sisalto {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        width: 100%;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    nav a {
+        display: block;
+    }
+
+    .esittely {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .esittely-kuva {
+        max-width: 320px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .numero-grid,
+    .osio-kortit,
+    .galleria-grid,
+    .galleria-grid-kaksi {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 1.65rem;
+    }
+}
